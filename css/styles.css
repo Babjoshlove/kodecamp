@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    max-width: 100%;
+    font-family: 'Poppins';
+}
+/*HEADER STYLING*/
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.dotted-bg {
+    background-image: radial-gradient(#26A69A 1px, transparent 0.5px);
+    background-size: 15px 15px;
+}
+.logo img{
+    height: 10rem;
+}
+.nav-links{
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+.nav{
+    display: flex;
+    align-items: center;
+}
+.btn{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+.login-btn{
+    background-color: #CBFFD0;
+    color: Log in;
+    font-family:'Poppins', sans-serif;
+    padding:1rem 3rem;
+}
+.sign-btn{
+    font-family:'Poppins', sans-serif;
+    padding:1rem 3rem;
+    background-color: #26A69A;
+    border-radius: 8px;
+}
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    background-image: radial-gradient(#26A69A 1px, transparent 0.5px);
+    background-size: 15px 15px;
+}
+.hero-box1{
+    padding: 4rem;
+    font-size: 2rem;
+ }
+ .hero-box1{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+ }
